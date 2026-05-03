@@ -1,0 +1,23 @@
+{
+  "hotkeys": {
+    "exit": "f11",
+    "reel_in": "right"
+  },
+  "delays": {
+    "cast_wait_time": 3.0,
+    "catch_wait_time": 3.0
+  },
+  "cast_button": {
+    "offset_x": -179,
+    "offset_y": -113
+  },
+  "detection": {
+    "threshold": 0.75,
+    "region_offset_x": -39,
+    "region_offset_y": -406,
+    "region_width": 78,
+    "region_height": 76,
+    "show_debug_window": true
+  },
+  "language": "zh"
+}
